@@ -184,6 +184,6 @@ if __name__ == "__main__":
         input_path = sys.argv[1]
     else:
         # Default to current directory if no argument provided
-        input_path = "../academic_reader/bio/Dorival_2006"
+        input_path = "../academic_reader/bio/Dorival_2006/missed"
 
     process_directory(input_path)
