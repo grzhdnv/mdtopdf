@@ -1,0 +1,63 @@
+/* Academic Styling */
+body {
+    font-family: "Georgia", "Times New Roman", serif;
+    line-height: 1.6;
+    max-width: 8.5in; /* Standard US Letter width */
+    margin: 0 auto;
+    padding: 1in;    /* Standard 1-inch academic margins */
+    background-color: white;
+    color: #111;
+    text-align: justify; /* Formal block alignment */
+}
+
+h1.title {
+    text-align: center;
+    text-transform: uppercase;
+    font-size: 2em;
+    margin-bottom: 2em;
+    border-bottom: none;
+}
+
+h2 {
+    font-variant: small-caps;
+    border-bottom: 1px solid #eee;
+    margin-top: 2em;
+}
+
+/* Specific styling for your bilingual quotes */
+blockquote {
+    font-style: italic;
+    margin: 1.5em 2em;
+    padding-left: 1.5em;
+    border-left: 2px solid #999;
+    color: #333;
+}
+
+/* Table of Contents */
+#TOC {
+    background: #f9f9f9;
+    padding: 20px;
+    border: 1px solid #ddd;
+    margin-bottom: 3em;
+    font-size: 0.9em;
+    text-align: left;
+}
+
+/* Footnotes */
+.footnotes {
+    font-size: 0.85em;
+    border-top: 1px solid #ccc;
+    margin-top: 4em;
+    padding-top: 1em;
+}
+
+/* Ensure links stay dark but visible */
+a {
+    color: #003366;
+    text-decoration: none;
+}
+a:hover { text-decoration: underline; }
+
+ @media print {
+    body { padding: 0; } /* Let the printer handle the 1in margin */
+}

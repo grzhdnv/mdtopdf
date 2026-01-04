@@ -1,0 +1,63 @@
+/* Kindle Scribe Optimized Styling */
+@page {
+    size: 6.2in 8.27in; /* Approximate Kindle Scribe / A5 size */
+    margin: 0.25in;
+}
+
+body {
+    font-family: "Georgia", "Times New Roman", serif;
+    font-size: 16pt; /* Larger base font for readability */
+    line-height: 1.4;
+    margin: 0;
+    padding: 0.25in;
+    background-color: white;
+    color: #000;
+    text-align: left; /* Left align is often better for reflow/e-ink */
+}
+
+h1.title {
+    text-align: center;
+    text-transform: uppercase;
+    font-size: 1.8em;
+    margin-bottom: 1em;
+    border-bottom: 2px solid #333;
+}
+
+h2 {
+    font-size: 1.4em;
+    font-variant: normal; /* Small caps can be hard to read on e-ink if small */
+    font-weight: bold;
+    border-bottom: 1px solid #aaa;
+    margin-top: 1.5em;
+}
+
+/* Blockquotes */
+blockquote {
+    font-style: italic;
+    margin: 1em 0.5em;
+    padding-left: 1em;
+    border-left: 4px solid #555; /* Thicker border for visibility */
+    color: #222;
+}
+
+/* Table of Contents */
+#TOC {
+    background: #fff;
+    padding: 10px;
+    border: 1px solid #999;
+    margin-bottom: 2em;
+    font-size: 0.9em;
+}
+
+/* Footnotes */
+.footnotes {
+    font-size: 0.8em;
+    border-top: 1px solid #000;
+    margin-top: 2em;
+    padding-top: 1em;
+}
+
+a {
+    color: #000; /* Links black for high contrast */
+    text-decoration: underline;
+}

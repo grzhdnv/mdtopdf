@@ -1,0 +1,11 @@
+[project]
+name = "mdtopdf"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.14"
+dependencies = [
+    "pypandoc>=1.16.2",
+    "pypdf>=6.5.0",
+    "weasyprint>=67.0",
+]
